@@ -1,9 +1,10 @@
-- Extensible
+- [Extensible](http://github.com/weirdpercent/lyracyst/wiki/New-APIs)
 - JSON/XML parsing
 - JSON/XML export
-- Rhymes, word info, and portmanteaus from [rhymebrain.com](http://rhymebrain.com/api.html)
+- Definitions, phrases, related words, and resource links from [onelook.com](http://www.onelook.com)
+- Rhymes, word info, and portmanteaus from [rhymebrain.com](http://rhymebrain.com)
 - Definitions from [urbandictionary.com](http://www.urbandictionary.com)
-- Definitions, examples, related words, pronunciations, hyphenation, phrases, and etymologies from [wordnik.com](http://developer.wordnik.com/docs.html)
+- Definitions, examples, related words, pronunciations, hyphenation, phrases, and etymologies from [wordnik.com](http://www.wordnik.com)
 - Supports multiple HTTP clients with [httpi](https://github.com/savonrb/httpi)
 - Supports multiple JSON parsers with [multi_json](https://github.com/intridea/multi_json)
 - Supports multiple XML parsers with [multi_xml](https://github.com/sferik/multi_xml)
