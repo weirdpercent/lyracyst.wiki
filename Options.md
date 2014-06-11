@@ -1,63 +1,52 @@
 ## Options
 
 ### Global Options
-    -f|--format fmt
+    -f|--format json or xml
 
     File format
 
     Default Value
     :   None
 
-    json or xml
-
 ---
 
-    -h|--http http
+    -h|--http httpclient, curb, em_http, net_http_persistent, excon, rack
 
     HTTP adapter
 
     Default Value
     :   net_http_persistent
 
-    httpclient, curb, em_http, net_http_persistent, excon, rack
-
 ---
 
-    -j|--json json
+    -j|--json oj, yajl, json_gem, json_pure
 
     JSON adapter
 
     Default Value
     :   oj
 
-    oj, yajl, json_gem, json_pure
-
 ---
 
-
-    -o|--out outfile
+    -o|--out filename.json or filename.xml
 
     Output file
 
     Default Value
     :   None
 
-    filename.json or filename.xml
-
 ---
 
-    -x|--xml xml
+    -x|--xml ox, libxml, nokogiri, rexml
 
     XML adapter
 
     Default Value
     :   rexml
 
-    ox, libxml, nokogiri, rexml
-
 ---
 
-    --[[no-]fo|--](no-)force
+    -[fo|--](no-)force
     Force overwrite
 
     Overwrites existing JSON & XML files
@@ -82,8 +71,7 @@
 #### Command: `help  command`
 Shows a list of commands or help for one command
 
-Gets help for the application or its commands. Can also list the commands in a
-way helpful to creating a bash-style completion function
+Gets help for the application or its commands. Can also list the commands in a way helpful to creating a bash-style completion function
 ##### Options
     -c
     List commands one per line, to assist with shell completion
@@ -92,16 +80,13 @@ way helpful to creating a bash-style completion function
 #### Command: `initconfig `
 Initialize the config file (~/.lyracyst.yml) using current global options
 
-Initializes a configuration file where you can set default options for command
-line flags, both globally and on a per-command basis.  These defaults override
-the built-in defaults and allow you to omit commonly-used command line flags
-when invoking this program
+Initializes a configuration file where you can set default options for command line flags, both globally and on a per-command basis.  These defaults override the built-in defaults and allow you to omit commonly-used command line flags when invoking this program
 ##### Options
     --[no-]force
     force overwrite of existing config file
 
 
-#### Command: `look  word`
+#### Command: `look word`
 Fetches word info from Onelook
 
 ##### Options
@@ -109,11 +94,11 @@ Fetches word info from Onelook
     Fetches resource links (verbose)
 
 
-#### Command: `rb  rhymebrain`
+#### Command: `rb`
 Rhymebrain operations
 
 ##### Options
-    --lang lang
+    --lang en, de, es, fr, ru, etc.
 
     ISO639-1 language code (optional). Eg. en, de, es, fr, ru
 
@@ -122,7 +107,7 @@ Rhymebrain operations
 
 ---
 
-    --max max
+    --max 10
 
     (optional) The number of results to return. If you do notinclude this parameter, RhymeBrain will choose how many words to show based on how many good sounding rhymes there are for the word.
 
@@ -131,23 +116,23 @@ Rhymebrain operations
 
 
 ##### Subcommands
-###### Command: `comb  combine`
+###### Command: `comb word`
 Fetches combined words (portmanteaus) from Rhymebrain.com
 
-###### Command: `inf  info`
+###### Command: `inf word`
 Fetches word info from Rhymebrain.com
 
-###### Command: `rhy  rhyme`
+###### Command: `rhy word`
 Fetches rhymes from Rhymebrain.com
 
-#### Command: `urb  word`
+#### Command: `urb word`
 Fetches definitions from Urban Dictionary
 
-#### Command: `wn  wordnik`
+#### Command: `wn`
 Wordnik operations
 
 ##### Options
-    --limit limit
+    --limit 5
 
     Maximum number of results to return
 
@@ -162,12 +147,12 @@ Wordnik operations
     If true will try to return the correct word root ('cats' -> 'cat'). If false returns exactly what was requested.
 
 ##### Subcommands
-###### Command: `def  define`
+###### Command: `def word`
 Fetch definitions from Wordnik
 
 Options
 
-    --defdict defdict
+    --defdict ahd,century,webster,wiktionary,wordnet or all
 
     CSV list. Source dictionaries to return definitions from. If 'all' is received, results are returned from all sources. If multiple values are received (e.g. 'century,wiktionary'), results are returned from the first specified dictionary that has definitions. If left blank, results are returned from the first dictionary that has definitions. By default, dictionaries are searched in this order: ahd, wiktionary, webster, century, wordnet
 
@@ -176,7 +161,7 @@ Options
 
 ---
 
-    -p|--part part
+    -p|--part noun,verb,adverb,adjective
 
     Comma-separated list of parts of speech. See http://developer.wordnik.com/docs.html#!/word/getDefinitions_get_2 for list of parts.
 
@@ -184,12 +169,12 @@ Options
     :   None
 
 
-###### Command: `ex  example`
+###### Command: `ex word`
 Fetch examples from Wordnik
 
 Options
 
-    -s|--skip skip
+    -s|--skip 5
 
     Results to skip
 
@@ -202,13 +187,13 @@ Options
     Show duplicate examples from different sources
 
 
-###### Command: `hyph  hyphen`
+###### Command: `hyph word`
 Fetches hyphenation and syllable stresses from Wordnik. Primary stress is red,
 secondary stress is bright white.
 
 Options
 
-    --source source
+    --source ahd
 
     Get from a single dictionary. Valid options: ahd, century, wiktionary, webster, and wordnet.
 
@@ -216,15 +201,15 @@ Options
     :   None
 
 
-###### Command: `ori  origin`
+###### Command: `ori word`
 Fetches etymologies from Wordnik
 
-###### Command: `phr  phrase`
+###### Command: `phr word`
 Fetches bi-gram phrases from Wordnik
 
 Options
 
-    --wlmi wlmi
+    --wlmi 13
 
     Minimum WLMI(weighted mutual info) for the phrase.
 
@@ -232,12 +217,12 @@ Options
     :   13
 
 
-###### Command: `pro  pronounce`
+###### Command: `pro word`
 Fetches pronunciations from Wordnik
 
 Options
 
-    --pt ptype
+    --pt IPA
 
     Text pronunciation type
 
@@ -248,7 +233,7 @@ Options
 
 ---
 
-    --src source
+    --src ahd
 
     Get from a single dictionary. Valid options: ahd, century, cmu, macmillan, wiktionary, webster, or wordnet
 
@@ -256,12 +241,12 @@ Options
     :   None
 
 
-###### Command: `rel  relate`
+###### Command: `rel word`
 Fetches related words from Wordnik
 
 Options
 
-    --rell rell
+    --rell 10
 
     Restrict to the supplied relationship types
 
@@ -270,10 +255,9 @@ Options
 
 ---
 
-    --relt reltypes
+    --relt synonym
 
-    Limits the total results per type of relationship type
+    Limits the total results per type of relationship type. See http://developer.wordnik.com/docs.html#!/word/getRelatedWords_get_4 for a complete list of types.
 
     Default Value
     :   None
-

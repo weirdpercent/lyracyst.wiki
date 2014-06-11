@@ -21,6 +21,8 @@ This gli command takes no flags or switches, it just passes the first argument t
 In the **lyracyst** folder create **newcommand.rb** (and if necessary, a **newcommand** subfolder and separate **newsubcommand.rb** files for each subcommand. Once again, here's the Urban class:
 
 ```ruby
+require 'httpi'
+require 'multi_json'
 module Lyracyst
   # Urban Dictionary is a crowd-sourced dictionary that focuses on slang and colloquialisms.
   class Urban
@@ -48,13 +50,22 @@ module Lyracyst
         list = result['list']
         Lyracyst.label(label)
         print Rainbow("|Tags|#{tags}|Type|#{rtype}").bright
-        x, y, dcont = 0, list.length - 1, []
+        st = { 'searchterm' => search }
+        Lyracyst.tofile(st)
         type = { 'type' => 'urban' }
         tags = { 'tags' => tags }
         rtype = { 'result type' => rtype }
         Lyracyst.tofile(type)
         Lyracyst.tofile(tags)
         Lyracyst.tofile(rtype)
+        e = Lyracyst::Urban::Define.new
+        e.urban_extra(list)
+      end
+      # Extra reptetive tasks
+      #
+      # @param list [Array] List of hashes to process
+      def urban_extra(list)
+        x, y = 0, list.length - 1
         while x <= y
           obj = list[x]
           author = obj['author']
