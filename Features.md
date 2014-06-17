@@ -7,5 +7,5 @@
 - Definitions from [urbandictionary.com](http://www.urbandictionary.com)
 - Definitions, examples, related words, pronunciations, hyphenation, phrases, and etymologies from [wordnik.com](http://www.wordnik.com)
 - Supports multiple HTTP clients with [httpi](http://github.com/savonrb/httpi)
-- Supports multiple JSON parsers with [multi_json](http://github.com/intridea/multi_json)
-- Supports multiple XML parsers with [multi_xml](http://github.com/sferik/multi_xml)
+- Supports multiple JSON parsers with [multi _ json](http://github.com/intridea/multi_json)
+- Supports multiple XML parsers with [multi _ xml](http://github.com/sferik/multi_xml)
