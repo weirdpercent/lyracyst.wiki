@@ -13,3 +13,4 @@ Lyracyst is a command line tool for fetching information about words. It uses th
 - [Rhymebrain](http://github.com/weirdpercent/lyracyst/wiki/Rhymebrain)
 - [Urban Dictionary](http://github.com/weirdpercent/lyracyst/wiki/Urban-Dictionary)
 - [Wordnik](http://github.com/weirdpercent/lyracyst/wiki/Wordnik)
+- [Wordsmith](http://github.com/weirdpercent/lyracyst/wiki/Wordsmith)

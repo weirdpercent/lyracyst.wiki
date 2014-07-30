@@ -6,6 +6,7 @@
 - Rhymes, word info, and portmanteaus from [rhymebrain.com](http://rhymebrain.com)
 - Definitions from [urbandictionary.com](http://www.urbandictionary.com)
 - Definitions, examples, related words, pronunciations, hyphenation, phrases, and etymologies from [wordnik.com](http://www.wordnik.com)
+- Anagrams from [wordsmith.org](http://www.wordsmith.org/anagram/advanced.html)
 - Supports multiple HTTP clients with [httpi](http://github.com/savonrb/httpi)
 - Supports multiple JSON parsers with [multi _ json](http://github.com/intridea/multi_json)
 - Supports multiple XML parsers with [multi _ xml](http://github.com/sferik/multi_xml)

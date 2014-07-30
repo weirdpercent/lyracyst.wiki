@@ -1,6 +1,6 @@
 ## Adding new APIs
 
-Adding new APIs to Lyracyst is pretty straightforward. Consult [gli's wiki](http://github.com/davetron5000/gli/wiki) to add commands, subcommands, and options to **lyracyst.rb**.
+Adding new APIs to Lyracyst is pretty straightforward. Consult [gli's wiki](http://github.com/davetron5000/gli/wiki) to add commands, subcommands, and options to the **cli** folder.
 
 Here's the Urban Dictionary command block as a simple example:
 

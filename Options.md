@@ -1,15 +1,6 @@
 ## Options
 
 ### Global Options
-    -f|--format json or xml
-
-    File format
-
-    Default Value
-    :   None
-
----
-
     -h|--http httpclient, curb, em_http, net_http_persistent, excon, rack
 
     HTTP adapter
@@ -68,6 +59,23 @@
 
 
 ### Commands
+
+#### Command: `ana`
+Fetches anagrams from Wordsmith
+
+#####Options
+    --case 0 - Lowercase, 1 - First Letter, 2 - Uppercase (default: 1)
+    --exclude=string     - Anagrams must exclude these words (default: none)
+    --include=string     - Anagrams must include this word (default: none)
+    --lang=string        - english,english-obscure,german,spanish,esperanto,french,italian,latin,dutch,portuguese,swedish,names (default: english)
+    --limit=integer      - Limits number of results returned (default: 10)
+    --[no-]linenum       - Show line numbers with anagrams
+    --[no-]list          - Show candidate word list only
+    --maxletters=integer - Maximum number of letters in each word (default: none)
+    --maxwords=integer   - Maximum number of words in each anagram (default: none)
+    --minletters=integer - Minimum number of letters in each word (default: none)
+    --[no-]repeat        - Repeat occurrences of a word OK
+
 #### Command: `help  command`
 Shows a list of commands or help for one command
 
