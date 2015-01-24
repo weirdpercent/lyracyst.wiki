@@ -136,6 +136,9 @@ Fetches rhymes from Rhymebrain.com
 #### Command: `urb word`
 Fetches definitions from Urban Dictionary
 
+#### Command: `wmap word`
+Maps out word info
+
 #### Command: `wn`
 Wordnik operations
 
